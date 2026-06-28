@@ -1,0 +1,10 @@
+# Ignore build outputs and temp files
+target/
+*.lock
+*.log
+*.tmp
+*.zip
+*.bak
+.idea/
+.vscode/
+.DS_Store
